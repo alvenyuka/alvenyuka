@@ -13,6 +13,7 @@ My finance background comes from my day job. I am a CPA Finalist with three year
 | [Kenya Aid Flows](https://github.com/alvenyuka/kenya-aid-flows) ([results page](https://kenya-aid-flows.vercel.app)) | A development-finance pipeline (Python, DuckDB, SQL checks) that measures how much of the aid planned for Kenya arrives in its year | IATI via d-portal: 469,065 transactions fetched, years 2010 to 2024 compared | 73% of scheduled aid arrived in its year across 2,901 activity-years |
 | [SACCO Stress Test](https://github.com/alvenyuka/SACCO-Stress-Test) | Estimates a Kenyan SACCO's IFRS 9 expected credit loss under three economic scenarios | Synthetic: 2,000 invented loans, no real SACCO data | Loss rises from KES 1.81M (base) to KES 19.27M (severe) |
 | [Kiva Microloan Funding Risk](https://github.com/alvenyuka/Kiva-Loans-Microfinance-Analytics) | Ranks new microloans by the risk they never get fully funded | Kiva: 671,205 loans | The riskiest 10% of loans hold 76% of the unfunded dollars |
+| [NSE Liquidity Radar](https://github.com/alvenyuka/nse-liquidity-radar) | An early-warning pipeline (Python, DuckDB, SQL checks) that flags Nairobi-listed shares likely to stop trading in the next five sessions | NSE daily prices and volumes (Mendeley Data): 68 companies, 2013 to 2024 | On shares that traded every day of the last week, PR-AUC 0.584 against 0.517 for a simple rule, ahead of it in all 9 test years |
 
 ## Financial models, checked by Python
 
