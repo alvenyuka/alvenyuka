@@ -20,23 +20,23 @@ Python, logistic regression, AUC 0.754 · [Try the demo](https://credit-risk-alv
 
 ### [Mobile-Money Fraud Detection](https://github.com/alvenyuka/Fraud-Detection-System)
 
-**Can a model catch fraud without freezing honest customers?** On simulated transfers, mine caught 2,742 of 2,754 frauds with 3 false alarms. A one-line rule caught 2,688 with none, so the model's real gain is 54 more frauds, mostly large ones. I would expect lower scores on real data.
+**Do you need a model to catch fraud?** Not on this data. On simulated transfers my model caught 2,742 of 2,754 frauds with 3 false alarms, and two simple checks did just as well. Then I changed one habit of the thief, leaving 1% of the money behind. The checks caught nothing and the model caught 5%, so I would not trust either one before testing it on a company's own data.
 
 Python, XGBoost · [Try the demo](https://fraud-detection-alven.vercel.app)
 
 ### [Kenya Aid Flows](https://github.com/alvenyuka/kenya-aid-flows)
 
-**Does aid arrive in the year it was planned for?** I cleaned 469,065 public aid transactions and compared plans with payments from 2010 to 2024. Across the 2,901 project-years I could compare, 73% of the planned money arrived in its planned year, or 61% with the UN refugee agency included.
+**Does aid arrive in the year it was planned for?** I cleaned 469,065 public aid transactions and compared plans with payments from 2010 to 2024. In the 2,901 cases I could compare, 73% of the planned money arrived in its year, or 61% with the UN refugee agency included. A project that got under 70% of its plan usually did so again the next year.
 
 Python, SQL, DuckDB · [See the results](https://kenya-aid-flows.vercel.app)
 
 ## More projects
 
-- **[Kiva Microloan Funding Risk](https://github.com/alvenyuka/Kiva-Loans-Microfinance-Analytics):** finds the small loans least likely to raise their full amount. In a test on 129,017 later loans, the 10% it ranked riskiest held 76% of the missing money.
-- **[NSE Liquidity Radar](https://github.com/alvenyuka/nse-liquidity-radar):** ranks Nairobi-listed shares by how likely they are to go a day without trading in the next five. It ranked them better than a simple rule in all 9 years tested, though on a short list of warnings the two were nearly equal.
-- **[SACCO Stress Test](https://github.com/alvenyuka/SACCO-Stress-Test):** estimates how much a savings co-operative could lose on its loans in a downturn, using IFRS 9 rules and an invented loan book.
-- **[Apple Valuation Model](https://github.com/alvenyuka/Apple-DCF-Valuation):** an Excel model built from Apple's annual reports. My main case values a share at $139.50, against a market price of $338.40 on 28 September 2026.
-- **[Stock Portfolio Tracker](https://github.com/alvenyuka/Stock-Portfolio-Tracker-Analytics-Engine):** an Excel and Power BI report on a practice portfolio of 16 stocks. A Python script recalculates 55 of its figures, and all 55 match.
+- **[Kiva Microloan Funding Risk](https://github.com/alvenyuka/Kiva-Loans-Microfinance-Analytics):** finds the small loans least likely to raise their full amount. In a test on 129,017 later loans, checking the riskiest 10% reached 75% of the missing money, or 84% when the score also counts the size of the loan. Sorting by size and length alone reached 73%.
+- **[NSE Liquidity Radar](https://github.com/alvenyuka/nse-liquidity-radar):** warns which Nairobi-listed shares are about to go a day without a trade. A daily list of 5 names held 57% of the cases, against 14% for names picked at random. Counting recent missed days did as well as two machine learning models.
+- **[SACCO Stress Test](https://github.com/alvenyuka/SACCO-Stress-Test):** works out how much a savings co-operative could lose on its loans in a bad year. On an invented loan book it copes with a bad year but not a very bad one, and loan dates that don't add up use most of the cushion.
+- **[Apple Valuation Model](https://github.com/alvenyuka/Apple-DCF-Valuation):** an Excel model built from Apple's annual reports. My main case values a share at $139.50, or $146.47 to $182.23 after fixing two weaknesses I found, against a market price of $338.40 on 28 September 2026.
+- **[Stock Portfolio Tracker](https://github.com/alvenyuka/Stock-Portfolio-Tracker-Analytics-Engine):** asks whether a practice portfolio's 32.2% yearly return was good stock picking. Two chip companies made 70% of the profit. Without them it returned 17.1%, close to the 16.7% of a US market fund.
 
 ## Finance experience
 
